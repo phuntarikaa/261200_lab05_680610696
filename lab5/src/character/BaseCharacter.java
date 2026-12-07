@@ -20,10 +20,10 @@ public class BaseCharacter implements Character {
     }
 
     public void levelUp(double exp){
-        this.exp += exp;          // เอา exp ที่ได้รับมาบวกเข้าสะสม
+        this.exp += exp;
         if (this.exp >= 100) {
             level++;
-            this.exp -= 100;      // หัก exp ที่ใช้อัปเลเวลแล้ว
+            this.exp -= 100;
             IO.println(this.name + " level up : " + this.level);
         }
 
@@ -32,7 +32,7 @@ public class BaseCharacter implements Character {
     public void attack(BaseCharacter enemy) {
         if (this.dead) {
             IO.println("You dead.");
-            return;                       // ตายแล้วทำอะไรไม่ได้ / ตีคนตายไม่ได้
+            return;
         }else if (enemy.dead){
             IO.println("Enemy dead.");
             return;
@@ -78,13 +78,13 @@ public class BaseCharacter implements Character {
 
     public void equipAccessory(BaseAccessory item) {
         for (int i = 0; i < accessory.length; i++) {
-            if (accessory[i] == null) {          // หาช่องว่างช่องแรก
+            if (accessory[i] == null) {
                 accessory[i] = item;
                 this.defend += item.upDefend();
                 this.runSpeed += item.upSpeed();
                 item.owner = this.name;
                 IO.println("You have : " + item.name);
-                return;                          // ใส่แล้วจบเลย
+                return;
             }
         }
         System.out.println("Bag full.");
@@ -92,8 +92,8 @@ public class BaseCharacter implements Character {
 
     public void unEquipAccessory(BaseAccessory item) {
         for (int i = 0; i < accessory.length; i++) {
-            if (accessory[i] == item) {          // เทียบ object ตัวเดียวกัน
-                accessory[i] = null;             // เคลียร์ช่อง
+            if (accessory[i] == item) {
+                accessory[i] = null;
                 this.defend -= item.upDefend();
                 this.runSpeed -= item.upSpeed();
                 IO.println("You drop : " + item.name);

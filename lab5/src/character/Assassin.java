@@ -14,7 +14,7 @@ public class Assassin extends BaseCharacter{
 
     public Assassin(String name) {
         super(name);
-        this.runSpeed = assassinSpeed(this.runSpeed);// ปรับให้ตรงกับ constructor ของ BaseCharacter
+        this.runSpeed = assassinSpeed(this.runSpeed);
         this.damage = assassinDamage(this.damage);
         IO.println("this is : " + name);
         IO.println("Level : " + this.level );

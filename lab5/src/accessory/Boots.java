@@ -3,7 +3,7 @@ package accessory;
 public class Boots extends BaseAccessory{
     private double speedBonus = 10;
 
-    public double upSpeed() {   // เปิดเผยแค่ค่าโบนัสของ armor ไม่ใช่ defend ของตัวละคร
+    public double upSpeed() {
         return speedBonus*this.level;
     }
 

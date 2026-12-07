@@ -18,7 +18,7 @@ public class Knight extends BaseCharacter{
 
     public Knight(String name) {
         super(name);
-        this.runSpeed = knightSpeed(this.runSpeed);// ปรับให้ตรงกับ constructor ของ BaseCharacter
+        this.runSpeed = knightSpeed(this.runSpeed);
         this.defend = knightDefend(this.defend);
         this.hp = knightHP(this.hp);
         IO.println("this is : " + name);

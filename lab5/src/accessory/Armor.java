@@ -3,7 +3,7 @@ package accessory;
 public class Armor extends BaseAccessory{
     private double defendBonus = 10;
 
-    public double upDefend() {   // เปิดเผยแค่ค่าโบนัสของ armor ไม่ใช่ defend ของตัวละคร
+    public double upDefend() {
         return defendBonus*this.level;
     }
 
